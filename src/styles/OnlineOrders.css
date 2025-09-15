@@ -1,0 +1,141 @@
+.onlineorders-container {
+  display: flex;
+  height: 100vh;
+}
+
+.onlineorders {
+  flex: 1;
+  padding: 20px;
+  background: #f9fafb;
+}
+
+h2 {
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+.platform-tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.platform-tabs button {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.platform-tabs button.active {
+  background: #ef4444;
+  color: white;
+  border-color: #ef4444;
+}
+
+.filters-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.filters-bar select,
+.filters-bar input {
+  padding: 6px 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.apply-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.showall-btn {
+  background: #374151;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.orders-table th,
+.orders-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+.orders-table th {
+  background: #f3f4f6;
+}
+
+.status {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status.preparing {
+  background: #fde68a;
+  color: #92400e;
+}
+
+.status.food-is-ready {
+  background: #bbf7d0;
+  color: #166534;
+}
+
+.status.dispatched {
+  background: #bfdbfe;
+  color: #1e40af;
+}
+.cell-main {
+  font-weight: 600;
+}
+
+.cell-sub {
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 2px;
+}
+
+.orders-table td {
+  vertical-align: top;
+}
+
+.status {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status.preparing {
+  background: #fde68a;
+  color: #92400e;
+}
+
+.status.ready {
+  background: #bbf7d0;
+  color: #166534;
+}
+
+.status.dispatched {
+  background: #bfdbfe;
+  color: #1e40af;
+}

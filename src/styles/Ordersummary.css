@@ -1,0 +1,167 @@
+/* Order Summary */
+.order-summary {
+  background: #ffffff;
+  border-right: 2px solid #00bcd4;
+  /* padding: 20px; */
+  display: flex;
+  flex-direction: column;
+  box-shadow: -3px 0 8px rgba(0, 0, 0, 0.05);
+}
+
+.items {
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  padding-top: 0;
+  padding: 20px;
+}
+
+.header-row {
+  background-color: #0097a7;
+  text-align: center;
+  display: grid;
+  grid-template-columns: 3fr 1fr 1fr;
+  /* 4 columns with different widths */
+  align-items: center;
+  /* vertical alignment inside grid cells */
+  border-bottom: 1px solid rgb(158, 156, 156);
+  height: 50px;
+  gap: 10px;
+  /* optional spacing between columns*/
+}
+
+.order-summary h3 {
+  text-align: center;
+  /* margin-bottom: 10px; */
+  color: #003f57;
+}
+
+.order-summary table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.order-summary th,
+.order-summary td {
+  border-bottom: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.order-summary th {
+  background: #e0f7fa;
+  color: #003f57;
+}
+
+.order-summary tr:hover td {
+  background: #f9f9f9;
+}
+.payment-total{
+ margin-top: auto;
+  display: flex;
+  justify-content: space-around;
+  gap: 55px;
+  border: 1px solid whitesmoke;
+  /* padding: 5px; */
+}
+.payment-actions {
+  /* margin-top: auto; */
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  border: 1px solid whitesmoke;
+  padding: 2px;
+}
+.total-text{
+    display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+}
+.split-btn{
+  padding: 10px 22px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+  background: #00bcd4;
+  color: #fff;
+}
+
+
+.payment-btn{
+  padding: 15px 35px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+/* Order Actions */
+.order-actions {
+  /* margin-top: auto; */
+  display: flex;
+  gap: 5px;
+  padding: 20px;
+  padding-top: 2px;
+}
+
+.btn {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn.primary {
+  background: #00bcd4;
+  color: #fff;
+}
+
+.btn.primary:hover {
+  background: #0097a7;
+}
+
+.btn.danger {
+  background: #e76f51;
+  color: #fff;
+}
+
+.btn.danger:hover {
+  background: #d64d2c;
+}
+
+.btn.success {
+  background: #8bc34a;
+  color: #fff;
+}
+
+.btn.success:hover {
+  background: #689f38;
+}
+
+.qty-controls {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.qty-controls button {
+  background-color: #d5f4f7;
+  border-radius: 8px;
+  border: 0.5px;
+  padding: 2px 6px;
+  cursor: pointer;
+}
+
+.qty-controls span {
+  min-width: 20px;
+  text-align: center;
+  display: inline-block;
+}

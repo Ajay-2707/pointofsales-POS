@@ -1,0 +1,47 @@
+.pos-container {
+  display: grid;
+  grid-template-columns: 500px 1fr 220px;
+  height: 86vh;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: #f4f9fc;
+  color: #002b36;
+  
+}
+
+/* Sidebar */
+.sidebar {
+  background: #003f57; 
+  color: #ffffff;
+  padding: 15px;
+  border-left: 2px solid #00bcd4; 
+  overflow-y: auto;
+  transition: 0.3s;
+}
+.sidebar-title {
+  font-size: 16px;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #00e5ff; 
+}
+.sidebar ul {
+  list-style: none;
+  padding: 10px;
+}
+.sidebar li {
+  border: #002b36;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-bottom: 6px;
+  transition: 0.2s;
+}
+.sidebar li:hover {
+  background: #005f73;
+  color: #00e5ff;
+  transform: translateX(4px);
+}
+
+
+
+
+

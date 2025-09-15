@@ -1,0 +1,49 @@
+.customer-form {
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  /* max-width: 400px; */
+  /* max-height: 80vh */
+}
+
+.customer-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.customer-form input,
+.customer-form textarea {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.customer-form textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.form-actions button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #f19393;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.form-actions button:hover {
+  background: #f1a0a0;
+}
